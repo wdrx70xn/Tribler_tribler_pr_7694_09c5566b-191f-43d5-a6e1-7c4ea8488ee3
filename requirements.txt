@@ -5,3 +5,4 @@ PyQt5==5.15.1
 PyQt5-sip==12.8.1
 pyqtgraph==0.12.3
 PyQtWebEngine==5.15.2
+# trigger build
